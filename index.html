@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IA8K Gallery | Fotos IA em 8K</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <div class="brand">IA8K Gallery</div>
+        <button id="cartButton" class="cart-button" aria-label="Abrir carrinho">
+          Carrinho <span id="cartCount">0</span>
+        </button>
+      </nav>
+      <div class="hero-content">
+        <p class="kicker">Coleção Premium • Licença Comercial</p>
+        <h1>Fotos geradas por IA em 8K para marcas que querem impactar.</h1>
+        <p>
+          Escolha imagens exclusivas com qualidade ultra alta para anúncios, capas,
+          redes sociais e projetos criativos.
+        </p>
+        <a href="#catalogo" class="cta">Ver catálogo</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="benefits">
+        <article>
+          <h2>8K real</h2>
+          <p>Arquivos prontos para impressão em grande formato e campanhas digitais.</p>
+        </article>
+        <article>
+          <h2>Entrega imediata</h2>
+          <p>Download instantâneo após pagamento com licença de uso clara.</p>
+        </article>
+        <article>
+          <h2>Curadoria exclusiva</h2>
+          <p>Coleções atualizadas semanalmente com temas em alta.</p>
+        </article>
+      </section>
+
+      <section id="catalogo" class="catalog">
+        <div class="section-header">
+          <h2>Catálogo de fotos IA 8K</h2>
+          <p>Selecione suas imagens favoritas e monte seu pacote.</p>
+        </div>
+        <div id="productGrid" class="product-grid"></div>
+      </section>
+    </main>
+
+    <aside id="cartDrawer" class="cart-drawer" aria-hidden="true">
+      <div class="cart-top">
+        <h2>Seu carrinho</h2>
+        <button id="closeCart" aria-label="Fechar carrinho">✕</button>
+      </div>
+      <ul id="cartItems" class="cart-items"></ul>
+      <div class="cart-footer">
+        <p>Total: <strong id="cartTotal">R$ 0,00</strong></p>
+        <button class="checkout">Finalizar compra</button>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
